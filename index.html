@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asif Foysal | Full-Stack Web Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+    <span class="theme-icon sun">☀️</span>
+    <span class="theme-icon moon">🌙</span>
+  </button>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#hero" class="nav-logo">AF</a>
+      <ul class="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-greeting animate-in">Hello, I'm</p>
+          <h1 class="hero-name animate-in">Asif Foysal</h1>
+          <p class="hero-tagline animate-in">Full-Stack Web Developer | MERN Stack Enthusiast | Creative Problem Solver</p>
+          <div class="hero-buttons animate-in">
+            <a href="mailto:asiffoysal104@gmail.com" class="btn btn-primary">
+              <span>📧</span> Email
+            </a>
+            <a href="https://linkedin.com/in/asiffoysal" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>in</span> LinkedIn
+            </a>
+            <a href="https://github.com/asiffoysal17" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>⌘</span> GitHub
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-wrap animate-in">
+          <img src="pic.jpg" alt="Asif Foysal" class="hero-image" />
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll down</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">About Me</h2>
+        <div class="about-content animate-on-scroll">
+          <div class="about-text">
+            <p>I am a passionate full-stack web developer with experience in building modern, responsive, and user-friendly web applications using HTML, CSS, JavaScript, React.js, Node.js, and MongoDB. I enjoy solving complex problems and continuously learning new technologies to improve my skills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card animate-on-scroll">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React.js</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </div>
+          <div class="skill-card animate-on-scroll">
+            <h3>Backend</h3>
+            <ul>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>MongoDB</li>
+              <li>REST APIs</li>
+              <li>JWT Authentication</li>
+            </ul>
+          </div>
+          <div class="skill-card animate-on-scroll">
+            <h3>Full-Stack</h3>
+            <ul>
+              <li>MERN Stack</li>
+              <li>CRUD Apps</li>
+              <li>Deployment on Vercel/Netlify</li>
+            </ul>
+          </div>
+          <div class="skill-card animate-on-scroll">
+            <h3>Tools</h3>
+            <ul>
+              <li>Git & GitHub</li>
+              <li>VS Code</li>
+              <li>Postman</li>
+              <li>npm</li>
+              <li>JSON & AJAX</li>
+            </ul>
+          </div>
+          <div class="skill-card skill-card-wide animate-on-scroll">
+            <h3>Soft Skills</h3>
+            <ul class="soft-skills">
+              <li>Problem Solving</li>
+              <li>Teamwork</li>
+              <li>Communication</li>
+              <li>Time Management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Portfolio</h2>
+        <div class="projects-grid">
+          <article class="project-card animate-on-scroll">
+            <h3>Project One</h3>
+            <p class="project-desc">A modern web application showcasing full-stack capabilities with a clean user interface and robust backend.</p>
+            <div class="project-tech">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="link-demo">Live Demo</a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="link-github">GitHub</a>
+            </div>
+          </article>
+          <article class="project-card animate-on-scroll">
+            <h3>Project Two</h3>
+            <p class="project-desc">An interactive dashboard with real-time data visualization and responsive design for multiple devices.</p>
+            <div class="project-tech">
+              <span>JavaScript</span>
+              <span>Express</span>
+              <span>REST API</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="link-demo">Live Demo</a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="link-github">GitHub</a>
+            </div>
+          </article>
+          <article class="project-card animate-on-scroll">
+            <h3>Project Three</h3>
+            <p class="project-desc">A CRUD application with authentication, user profiles, and seamless deployment on Vercel.</p>
+            <div class="project-tech">
+              <span>MERN</span>
+              <span>JWT</span>
+              <span>Tailwind</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="link-demo">Live Demo</a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="link-github">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Contact</h2>
+        <div class="contact-wrapper animate-on-scroll">
+          <div class="contact-info">
+            <a href="tel:+8801408396583" class="contact-item">
+              <span class="contact-label">Phone</span>
+              <span>+880 1408-396583</span>
+            </a>
+            <a href="mailto:asiffoysal104@gmail.com" class="contact-item">
+              <span class="contact-label">Email</span>
+              <span>asiffoysal104@gmail.com</span>
+            </a>
+            <a href="https://github.com/asiffoysal17" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <span>github.com/asiffoysal17</span>
+            </a>
+            <a href="https://linkedin.com/in/asiffoysal" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <span>linkedin.com/in/asiffoysal</span>
+            </a>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Your message..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Asif Foysal. Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
